@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=New+Rocker&family=Nosifer&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Playwrite+NO:wght@100..400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Sansation:ital,wght@0,300;0,400;0,700;1,300;1,400;1,700&display=swap');
+
+
+
+
+h2 {   
+    text-align: center;
+}
+h1{
+      font-family: "New Rocker", system-ui;
+color: rgb(85, 235, 115);
+}
+p{
+  font-family: "Playwrite NO", cursive;
+color: rgb(160, 233, 180);
+}
+.urdu{
+      font-family: "Noto Nastaliq Urdu", serif;
+text-align: end;
+}
+.copy {
+
+color: rgb(185, 206, 99);
+  font-family: "Sansation", sans-serif;
+
+}
+body{
+      background-color: rgb(69, 69, 74);
+}
